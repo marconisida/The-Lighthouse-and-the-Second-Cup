@@ -2,7 +2,7 @@
 
 *How a simulated homeowner became a reader and helped choose an ending*
 
-Marco Nisida · Nisida Tech · Narrative case study · Public edition 1.0 · 25 December 2026
+Marco Nisida and Fausto Augusto Nisida · Nisida Tech · Narrative case study · Public edition 1.0 · 25 December 2026
 
 [PDF](The-Lighthouse-and-the-Second-Cup-v1.0.pdf) · [Data and sources](#data-and-sources) · [Series index](https://github.com/marconisida/Agent-Civilization)
 
@@ -77,7 +77,7 @@ AI assisted the analysis and writing. This public edition has not undergone exte
 
 [text-sales.csv](text-sales.csv)
 
-Suggested citation — Nisida, M. (2026). *The Lighthouse and the Second Cup* Public edition 1.0. Nisida Tech. https://github.com/marconisida/The-Lighthouse-and-the-Second-Cup
+Suggested citation — Nisida, M., & Nisida, F. A. (2026). *The Lighthouse and the Second Cup* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25622643
 
 [First public edition](https://github.com/marconisida/Agent-Civilization/tree/78b19f052f1490397831545ee49ecfae0874a064/papers/03-lighthouse) · [Research series](https://github.com/marconisida/Agent-Civilization)
 
